@@ -9,7 +9,7 @@ Ecrire du code asynchrone avec async et await,
 Et se servir de asyncio.Queue, asyncio.Lock et asyncio.gather.
 
 ## Lancement
-```bash```
+```bash
 python3 borabora.py lundi.txt
 ```
 tail -f /tmp/borabora.log
